@@ -1,0 +1,99 @@
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Calculator container */
+.calculator-container {
+    padding: 20px;
+}
+
+.calculator {
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    width: 320px;
+}
+
+/* Display styling */
+.display {
+    background: #000;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    text-align: right;
+}
+
+.display-previous {
+    color: #888;
+    font-size: 14px;
+    height: 20px;
+}
+
+.display-current {
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    min-height: 40px;
+    overflow: hidden;
+}
+
+/* Button grid */
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Button base styles */
+.btn {
+    height: 60px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* Button color schemes */
+.btn-number {
+    background: #333;
+    color: white;
+}
+
+.btn-operator {
+    background: #ff9500;
+    color: white;
+}
+
+.btn-function {
+    background: #a6a6a6;
+    color: black;
+}
+
+.btn-equals {
+    background: #ff9500;
+    color: white;
+    grid-column: span 2; /* Make equals button wider */
+}
